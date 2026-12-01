@@ -1,34 +1,34 @@
 {
     "engine_files": {
-        "dependency-lock.json": "f5935888f19374aa96f04699c199e2407761d7da64b7d5cfa542bee61a65ba1b",
+        "dependency-lock.json": "34ad00234771be55bd2ef25b5c4444e28d3526cb258ccefed6a30709c457817f",
         "framework-lock.json": "bcda173fbb18d26c6d884d2702c94136046ff3552c39ec7fa5a3479d69b79669",
-        "package-revision.json": "eb0fde3f41a09f332b8a86a7b2be425b9fe2a1a2ae3d7823b62c4eef656697e8",
+        "package-revision.json": "84e119505756522c4a92ad7c3ffae5dfdc2b6877b40a37a38e5f06b301f80405",
         "schemas/authoring.schema.json": "c391af9652e7cd841bccf06facc49348de21ea072dce72efa4f5e7881b4eb3da",
         "schemas/binding-branding-props.schema.json": "930bbfdbd0dbe714d3d57b75c6eaa3791ac5bf12e6087d64d5334f40989a2b24",
         "schemas/binding-descriptor.schema.json": "93b32c03babadb340c22571049092e57ac66774454392e16f559d85638cc134f",
         "schemas/binding-navigation-props.schema.json": "be59c3270504705b577f2cd0c940d28cfd07c1ea47ccc1824028d20ffcb249a6",
         "schemas/binding-outline-props.schema.json": "81c0dbdeab6dde52bd5d5a6428726e8c505362b8f8aadd6394e6ec82d8856ea0",
         "schemas/capabilities.schema.json": "f1a7710434bb262d1e468de55b71d6ff2f243fe86b3321e31f9d21cede5442cd",
-        "schemas/component-call.schema.json": "e6328ef33fa187fdc92259dbdc45ccc44af8d79a46cf5d0126e5c511d38466f4",
-        "schemas/component-catalog-entry.schema.json": "dc90831d01d7e3c32639614704e1168f18bf811301dc684673e01b34c2ef770e",
+        "schemas/component-call.schema.json": "17b2b3225f3231162f5aee6f78eeb647b155adc58612986942aef9dc295329df",
+        "schemas/component-catalog-entry.schema.json": "a339b9c1a4b1443aac2bc507e95913db30d452af825f3e78a682a01090dc00ee",
         "schemas/component-source-metadata.schema.json": "e96361140c1fe2d7e4702757c4789205600f7c125cf13bd53dba04a640140958",
         "schemas/declarative-block.schema.json": "26f67cfa36d261014698e0cc6f0573b7a04d36af53cccbf3662bcd24aa3a222a",
         "schemas/declarative-layout.schema.json": "a2c8e2a4beb300496410e49f231a5975b9619fc994bd20dca48f1905dfeac4de",
         "schemas/declarative-section.schema.json": "1072ce45bb6e298e7d29c421a08c1d8b5702c0a0e1db26eb6664ce5578535a34",
-        "schemas/declarative-smart-view.schema.json": "bdfbfc364fe66bf7557cb6c41339572f7a915267eed2e2bcc6e3c11eeb44bd85",
+        "schemas/declarative-smart-view.schema.json": "a7b0c721e8fedcd99d7eefe11de0a6f0b472efdbcc95dab87987e6f5c8bd3a3f",
         "schemas/declarative-view-tree.schema.json": "49a3f1b95eabafccee0f36da03e7245664ef05f1d9f8866bbb90a53429c871bf",
-        "schemas/design-atlas.schema.json": "ea91706776e0ef533720abb60e5d8b62987ff85c3f7b4a90e1ce50c91807e636",
+        "schemas/design-atlas.schema.json": "ab19c17bb1b2ee92916e66f21dab352f5c49c0abec97f8692cb64274f1b125fe",
         "schemas/documentation-lock.schema.json": "98b3bb34c7b8d9bc5d5c055f5127190444cb01176ddac612822bf1f13cb0c0b4",
         "schemas/documentation-source.schema.json": "8178f2369939f85fe6655d2f5a6de98c7301a9bdeef54cf51dedaf00fe919d94",
         "schemas/documentation-status.schema.json": "29ea5ea1d3ed3018915a48074a3c74bd1cd03099c12282e74f3a573b8fa26a51",
         "schemas/effective-component-catalog.schema.json": "6df4e4801dd2c0d897a6437a5ea9d4fabf852714ea0e97516dd7829c4c738b44",
-        "schemas/framework-lock.schema.json": "dd912d4158bba1829d34040c98f9043d9d6acbcfed1493bf08cd8d5667beb2b3",
+        "schemas/framework-lock.schema.json": "ec73065be67fd3d2e1902f7c7637d57e7cffad5a4a6a4fe1f991a822efccabf5",
         "schemas/lang.schema.json": "e52ff635be5fe60e5a821d4db9c6a15c39b1ef7d47a9955005f6c750eb1c224a",
         "schemas/locale-route-receipt.schema.json": "d53423c27ada694f54328f6bf1ed7d0958ddf7a96fa811f5c967247bc2fa1ee7",
         "schemas/operation-result.schema.json": "1a9156fd3f6a0ddb12bf8bd42a60c003aaa46c27ffbcb85d708496d4fdb2c85c",
         "schemas/page.schema.json": "c46db707b815752dad056ae26f198bcfb60974134db596e29bddaf8e6fa00188",
         "schemas/performance-receipt.schema.json": "05c38cc62cbb89e37f47c39fb4af34d453d33f6b44e64bec9398ea4fe6f05fae",
-        "schemas/presentation.schema.json": "7a1e46b951787e82dee849c48d202d6afe54723f384f4f64e885b3fb21da920a",
+        "schemas/presentation.schema.json": "bca7311bb2e34187e97c5d5dee8ad2b1f88c3966363be0d8d3446a69c6606037",
         "schemas/qa-plan-draft.schema.json": "27c1e4c0024dccf8d1a55374c0c1f06592fbe916421f45e140d176cf7c412c5c",
         "schemas/qa-plan.schema.json": "f76070a19af860858499cafebc6153e9add1b0bc975263ca83ecec09d0eacec9",
         "schemas/qa-reference-draft.schema.json": "87dcd5d5e5509a10f56fb97192500addc566d62dd4bd938a28582e6f05f22154",
@@ -42,7 +42,7 @@
         "schemas/scaffold-plan.schema.json": "042ba3af9b59fcd75e72c929095f640e5a2196ef10ca942916545b2d3ac76646",
         "schemas/search-index.schema.json": "21b9990de915615505e0e05758497e8fcc93c4464483df3f06a3cda916f47eac",
         "schemas/section.schema.json": "12c97635d17c41e0c5290fe2b8dabdf3fdd1d1ebf52a5171d4431172d7410cd6",
-        "schemas/site.schema.json": "89589d42df61948d797c90dc502029deee8a69a92abbe070e968a6552db79f24",
+        "schemas/site.schema.json": "eb148457e05270a373bb6e87e7c3a3628ec8e6b3caa2718260a4270c23f36e2f",
         "schemas/smart.manifest.schema.json": "9d65a9b3d63567ef8a12dd43f5c3e24913e2659105b088778dc50476a9578037",
         "schemas/smart.preset.schema.json": "d2307c3fcafe6cf6349d16e4084471a2959af72df58fa648020991b719098ee3",
         "schemas/smart.view.schema.json": "22471684bb6c1606633cb5e266acfd48e73bdb5f03b1e0a57dafd309229927de",
@@ -104,7 +104,7 @@
         },
         "content/ru/components/alert.md": {
             "owner": "project",
-            "sha256": "fac2ef8c6b1db814489e95690ac2e7d2990b27e418f9111f286b279904b8e5ac"
+            "sha256": "1fe66da0ae9442810fb7de1d4c68f6983b8351be2805d197a8b4d5baf8fed3f6"
         },
         "content/ru/components/backlinks.md": {
             "owner": "project",
@@ -113,10 +113,6 @@
         "content/ru/components/badge.md": {
             "owner": "project",
             "sha256": "48a65846f8364b2d2382bca84ed3a2121a759b60a47aed3060f61c9833c0e43a"
-        },
-        "content/ru/components/banner.md": {
-            "owner": "project",
-            "sha256": "f840fbfa9d4464964259e93c9c58b8447d8afc6910728de446c7167471273bee"
         },
         "content/ru/components/button.md": {
             "owner": "project",
@@ -284,7 +280,7 @@
         },
         "content/ru/lang.json": {
             "owner": "project",
-            "sha256": "563d7980a0aa29910be658d8447cd118a0701e185f8e5adb311ee87fd5ae46e2"
+            "sha256": "3b63a855af6ed959f178e7eadd067ae1a8d6be6e4bf34f3c059b840a727f0938"
         },
         "content/ru/project-demos.md": {
             "owner": "project",
@@ -300,11 +296,11 @@
         },
         "contracts/generated/documentation-source.json": {
             "owner": "project",
-            "sha256": "7a4de5b34c14abc431ebb3b48f3486a354b56725b04827c1d767a162a34806a3"
+            "sha256": "25a80d4bd4dfefc5759b834086dcd0e17b324f7559d78239f1db1ba8552aabff"
         },
         "contracts/generated/framework-contract-registry.json": {
             "owner": "project",
-            "sha256": "e92fc865a008015cb24065c71ef591dd7271402628e793be32973dfea614f9e7"
+            "sha256": "b6d0855bbddbc48bc2ab87e9ee5e273fc161f16d0ca735d44b2d4f4d0cfa60c8"
         },
         "design/blocks/project.footer-smart.json": {
             "owner": "project",
@@ -320,7 +316,7 @@
         },
         "docara.json": {
             "owner": "project",
-            "sha256": "a2e484767a9e34ff40a5c86b3f6a147fcd8142e4cc3fd6b2e11708f16a758d98"
+            "sha256": "b64c1c1b9458fa9cf38a2af6613768188bd102ef5228037ee0c6d31350574d50"
         },
         "redirects.json": {
             "owner": "project",
@@ -328,7 +324,7 @@
         },
         "simai-framework.lock.json": {
             "owner": "project",
-            "sha256": "ed3e04fa75f63d45406e4ba56841d5b992ca4ec0fcde4f5e56ad2c90e72ce656"
+            "sha256": "a162de310671bb5cacfbb88549b2f7d15fa8d87130d5adc5006aadf26be77620"
         },
         "smart/project.footer-links/assets/footer-links.css": {
             "owner": "project",
@@ -356,7 +352,7 @@
         },
         "smart/project.install-builder/assets/install-builder.js": {
             "owner": "project",
-            "sha256": "9b4bab48843aeb065893ec5d6e8e43dbd9d0eed4628b117a945c4388b2f8c81d"
+            "sha256": "f3b85a7bd4a59175dc7a0f86f52a9870cdf0d26e6906bef5ddabefb211634bb4"
         },
         "smart/project.install-builder/manifest.json": {
             "owner": "project",
@@ -364,7 +360,7 @@
         },
         "smart/project.install-builder/template/default.php": {
             "owner": "project",
-            "sha256": "3dfd34f79e28041f97dda128a7e90c5b6aabbcf6cb68a49bd7b64198e2934a8f"
+            "sha256": "62443e65cd0d7600ddf078b1dbebc9a5d87752dde86d5f2e5e624a574b6ad2c8"
         },
         "smart/project.install-builder/view/default.json": {
             "owner": "project",
@@ -396,7 +392,7 @@
         },
         "smart/project.product-configurator/assets/product-configurator.js": {
             "owner": "project",
-            "sha256": "bee8d0ec52efa85803d1a6f558358af32376c73229aa87a6035f1bfa599b0bcf"
+            "sha256": "a78f2b6898fa231e870af187512a491137cf5caa60f679fcf2dead19954b756f"
         },
         "smart/project.product-configurator/manifest.json": {
             "owner": "project",
