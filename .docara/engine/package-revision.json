@@ -2,7 +2,7 @@
     "immutable": true,
     "name": "simai/docara",
     "schema": "docara.package_revision.v1",
-    "source_revision": "a43fef39ae9932c174355ffedc9e088f76c71116",
-    "tree_sha256": "b7ec9c4759f7ac4046eb4f4e097d2e04cc54cef0eeda7d47036dd26d35674b5d",
-    "version": "v3.17.0"
+    "source_revision": "190b7f4b9c75109bfe2aab0d66054401132abdc2",
+    "tree_sha256": "44ca3da38ecb7bd07b1f18fb51ac8012d8de4c5981f3adbf7e9c11fe73bbf156",
+    "version": "v3.20.0"
 }
