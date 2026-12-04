@@ -1,0 +1,360 @@
+{
+  "id": "workbench.site_pages",
+  "schema_id": "site.pages",
+  "label": "Страницы сайта",
+  "history_keep": null,
+  "fields": [
+    {
+      "constraints": {
+        "max_length": 120
+      },
+      "key": "slug",
+      "label": "Slug",
+      "localized": true,
+      "position": 10,
+      "required": true,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 191
+      },
+      "key": "title",
+      "label": "Title",
+      "localized": true,
+      "position": 20,
+      "required": true,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {},
+      "hidden": true,
+      "key": "order_index",
+      "label": "Order index",
+      "localized": false,
+      "position": 30,
+      "required": false,
+      "type": "integer",
+      "type_version": 1,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 512
+      },
+      "hidden": true,
+      "key": "target",
+      "label": "Target",
+      "localized": false,
+      "position": 40,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 2000
+      },
+      "key": "description",
+      "label": "Description",
+      "localized": true,
+      "position": 50,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "options": [
+          {
+            "label": "Текст",
+            "value": "text"
+          },
+          {
+            "label": "Блоки",
+            "value": "blocks"
+          }
+        ]
+      },
+      "key": "content_mode",
+      "label": "Форма содержимого",
+      "localized": true,
+      "position": 60,
+      "required": false,
+      "type": "choice",
+      "type_version": 1,
+      "visibility": "public"
+    },
+    {
+      "constraints": {},
+      "key": "body",
+      "label": "Текст",
+      "localized": true,
+      "position": 70,
+      "required": false,
+      "type": "html",
+      "type_version": 1,
+      "visibility": "public"
+    },
+    {
+      "constraints": {},
+      "key": "blocks",
+      "label": "Блоки",
+      "localized": true,
+      "position": 80,
+      "required": false,
+      "type": "content",
+      "type_version": 1,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 120
+      },
+      "hidden": true,
+      "key": "records_storage",
+      "label": "Gives out records of",
+      "localized": false,
+      "position": 120,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "protected"
+    },
+    {
+      "constraints": {},
+      "key": "visible_in_menu",
+      "label": "Show in menus",
+      "localized": false,
+      "position": 170,
+      "required": false,
+      "type": "boolean",
+      "type_version": 1,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 191
+      },
+      "key": "seo_title",
+      "label": "Window title",
+      "localized": true,
+      "position": 230,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 500
+      },
+      "key": "seo_description",
+      "label": "Description for search engines",
+      "localized": true,
+      "position": 240,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {
+        "max_length": 512
+      },
+      "key": "canonical",
+      "label": "Canonical address",
+      "localized": true,
+      "position": 250,
+      "required": false,
+      "type": "string",
+      "type_version": 2,
+      "visibility": "public"
+    },
+    {
+      "constraints": {},
+      "key": "noindex",
+      "label": "Keep out of search engines",
+      "localized": true,
+      "position": 260,
+      "required": false,
+      "type": "boolean",
+      "type_version": 1,
+      "visibility": "public"
+    }
+  ],
+  "schema": {
+    "owner_package": "larena/storage",
+    "fields": [
+      {
+        "constraints": {
+          "max_length": 120
+        },
+        "key": "slug",
+        "localized": true,
+        "required": true,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 191
+        },
+        "key": "title",
+        "localized": true,
+        "required": true,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {},
+        "key": "order_index",
+        "required": false,
+        "type": "integer",
+        "type_version": 1,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 512
+        },
+        "key": "target",
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 2000
+        },
+        "key": "description",
+        "localized": true,
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "options": [
+            {
+              "label": "Текст",
+              "value": "text"
+            },
+            {
+              "label": "Блоки",
+              "value": "blocks"
+            }
+          ]
+        },
+        "key": "content_mode",
+        "localized": true,
+        "required": false,
+        "type": "choice",
+        "type_version": 1,
+        "visibility": "public"
+      },
+      {
+        "constraints": {},
+        "key": "body",
+        "localized": true,
+        "required": false,
+        "type": "html",
+        "type_version": 1,
+        "visibility": "public"
+      },
+      {
+        "constraints": {},
+        "key": "blocks",
+        "localized": true,
+        "required": false,
+        "type": "content",
+        "type_version": 1,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 120
+        },
+        "key": "records_storage",
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "protected"
+      },
+      {
+        "constraints": {},
+        "key": "visible_in_menu",
+        "required": false,
+        "type": "boolean",
+        "type_version": 1,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 191
+        },
+        "key": "seo_title",
+        "localized": true,
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 500
+        },
+        "key": "seo_description",
+        "localized": true,
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {
+          "max_length": 512
+        },
+        "key": "canonical",
+        "localized": true,
+        "required": false,
+        "type": "string",
+        "type_version": 2,
+        "visibility": "public"
+      },
+      {
+        "constraints": {},
+        "key": "noindex",
+        "localized": true,
+        "required": false,
+        "type": "boolean",
+        "type_version": 1,
+        "visibility": "public"
+      }
+    ]
+  },
+  "role_bindings": [
+    {
+      "role_ref": "site_node@v1"
+    }
+  ],
+  "source": {
+    "structure_version": 7,
+    "schema_version": 8
+  },
+  "adoption": {
+    "schema_id": "site.pages",
+    "owner_prefix": "site.pages:",
+    "owner_field": "slug"
+  }
+}
