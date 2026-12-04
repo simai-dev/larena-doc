@@ -26,12 +26,14 @@
         "docs:source:write": "@php scripts/documentation-impact.php source-contract --write",
         "docs:test": [
             "@php tests/documentation-impact-test.php",
-            "@php tests/docara-release-status-test.php"
+            "@php tests/docara-release-status-test.php",
+            "@php tests/larena-sitepack-test.php"
         ],
         "docs:check": [
             "@docs:test",
             "@docs:engine:check",
             "@php scripts/documentation-impact.php check --require-docara"
-        ]
+        ],
+        "larena:sitepack": "@php scripts/larena-sitepack.php --out=build_larena/larena-doc.sitepack.zip --published --report=build_larena/report.json"
     }
 }
